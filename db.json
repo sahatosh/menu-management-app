@@ -1,0 +1,10 @@
+{
+  "singleMenus": [
+    {
+      "id": "1",
+      "name": "Home",
+      "status": "Active"
+    }
+  ],
+  "subMenus": []
+}
